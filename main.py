@@ -72,6 +72,8 @@
 # 		self.balance+=a
 # 	def get_balance(self):
 # 		return self.balance
+
+
 # ob=BankAccount('Alice',20)
 # ob.deposit(10)
 # print(ob.get_balance())
